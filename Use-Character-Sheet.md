@@ -1,12 +1,23 @@
 # Use Character Sheet
 This place deals with how to use seats that have not been covered elsewhere.
 
+* [Roll](#Roll)
+* [Show Item](#Show-Item)
+* [Spirit Burn](#Spirit-Burn)
+
 ## Roll
 If you press the name of each stet, the corresponding dice will roll automatically. If you need a correction, you can turn on the relevant settings.
 
 ![image](https://user-images.githubusercontent.com/15700174/132125663-159b74ab-1344-41ca-becc-3a59082b1581.png)
 
 ![image](https://user-images.githubusercontent.com/15700174/132125733-1283a4c1-6b73-41a3-aa6b-90ee332a710e.png)
+
+## Show Item
+Talent, equipment, items, and Bonds in the character sheet can be shown in the chat window by clicking on the image next to them.
+
+![image](https://user-images.githubusercontent.com/15700174/132129435-52f2b9a4-39c6-4c2b-b363-c3d8cd4ce1d8.png)
+
+![image](https://user-images.githubusercontent.com/15700174/132129453-d775e34a-26af-4c86-9159-df0d6dc34a7a.png)
 
 ## Spirit Burn
 Spirit Burn is located on the Talent tab and automates the use of Spirit Crest.
